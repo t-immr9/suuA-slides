@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suuA-slides";
-const VERSION = "9fb83c3e8d09";
+const VERSION = "ddbb666ada3d";
 const FILES = {
  "index.html": "4bd0c3893897",
  "geometry/2-9_futatsu-no-en.html": "943b7a56fbfc",
@@ -40,7 +40,7 @@ const FILES = {
  "geometry/katex/fonts/KaTeX_Size3-Regular.woff2": "19a7caadfb66",
  "geometry/katex/fonts/KaTeX_Size4-Regular.woff2": "9bed17fb92f2",
  "geometry/katex/fonts/KaTeX_Typewriter-Regular.woff2": "7a08883fffc6",
- "math-activities/3-3_saidai-kouyakusuu.html": "d04069144021",
+ "math-activities/3-3_saidai-kouyakusuu.html": "a9904f2d8f4f",
  "math-activities/3-5_gojohou.html": "df3f9933b8c1",
  "math-activities/3-6_futei-houteishiki.html": "c648e4fd7905",
  "math-activities/katex/katex.min.css": "3f94e1b737ae",
